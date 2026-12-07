@@ -1,0 +1,12 @@
+{
+    "admin": {
+        "password": "scrypt:32768:8:1$mVkFI4PCeEx1V5UB$2afd71b4c9ca0ee98477eb26ce1cc1d393997b6b729a5ce7a3c3488cd69f89b8fb4789ffe82408b7d8fb89b79aa829036ba252bff82cdbafcfc1872cbb97ea29",
+        "registered_at": "2026-11-24 16:24:04",
+        "last_login": "2026-11-24 16:35:24"
+    },
+    "Dundeon Master": {
+        "password": "scrypt:32768:8:1$EsxOTbwEVzTAG9KD$466a3cf7c8f1982259c0a83d9d6cbf69129fe0e73bf33c32b843bded55480cc015eaaeb7f6968e2a486a6a0b1584c422903c75fecf92b5a5b175c24dd964d5bb",
+        "registered_at": "2026-11-24 16:37:50",
+        "last_login": null
+    }
+}

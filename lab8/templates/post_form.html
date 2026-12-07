@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Создание поста</h2>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        <p>{{ form.title.label }}<br>{{ form.title(size=50) }}</p>
+        <p>{{ form.content.label }}<br>{{ form.content(rows=5, cols=50) }}</p>
+        <p>{{ form.category.label }}<br>{{ form.category() }}</p>
+        <p>{{ form.tags.label }}<br>{{ form.tags(size=5) }}</p>
+        <p>{{ form.is_private() }} {{ form.is_private.label }}</p>
+        <p>{{ form.submit() }}</p>
+    </form>
+{% endblock %}
